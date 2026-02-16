@@ -1,0 +1,49 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.box {
+    background-color: #ffea00;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.row {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.row-1 {
+    grid-template-columns: 1fr;
+}
+
+.row-2 {
+    grid-template-columns: 1fr 1fr;
+}
+
+.row-3 {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.row-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.row-6 {
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.row-12 {
+    grid-template-columns: repeat(12, 1fr);
+}
